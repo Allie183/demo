@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/first.css">
+    <title>一汪無際：No Way Home</title>
+</head>
+<body>
+    <div class="top">
+      <h1 class="logo">
+        <a href="index.html">
+            <span>一汪無際:No Way Home</span> 
+        </a>
+      </h1>
+        <ul class="page">  
+            <a href="index.html" style="text-decoration:none">
+            <li class="brand " >
+               <span>專題簡介</span> 
+            </li></a>
+            <a href="system01.html" style="text-decoration:none">
+            <li class="brand ">
+               <span>系統展示</span> 
+            </li></a>
+            <a href="team.html" style="text-decoration:none">
+            <li class="brand ">
+              <span>組員介紹</span> 
+            </li></a>
+            
+           
+          </ul>
+
+    </div>
+    <div class="wrap">
+        <div class="left">
+            <ul class="page1">  
+                <center>
+                <li class="brand1 " onclick="openPage('add', this, '')" id="defaultOpen">
+                   <p class="a1">專題緣起</p> 
+                </li>
+                
+                <li class="brand1 " onclick="openPage('alter', this, '')">
+                   <p class="a1" >專題特色</p> 
+                </li>
+                
+                <li class="brand1 " onclick="openPage('delete', this, '')">
+                  <p class="a1" >專題貢獻</p> 
+                </li>
+              </center>
+              </ul>
+
+        </div>
+        <div class="right2">
+          <div class="add">
+            <div id="add" class="tabcontent">
+              <span class="text">&emsp;過去動保處常收到幼犬棄犬的相關通報，除了民眾自家狗所生惡意遺棄的幼犬之外，有些是流浪狗所自行繁衍的。為了減少此種情況導致流浪狗數量上升的情況氾濫，目前動保處已規定狗狗之飼主，必須要應法帶狗狗去進行絕育手術，有特殊情況者例外。但現在最大的問題是沒有家在外遊蕩的狗狗們，但收容所的空間有限，這也讓他們的生存備感威脅。TNR（Trap捕捉、Neuter結紮、Return放回）是目前台灣動物協會證實能有效控制流浪動物數量增加的方法，同時也能夠維持社區與動物品質，可以說是最有效的處理方式，但捕捉行動需仰賴民眾透過電話自行通報又是一件耗費雙方勞力與時間的事情。
+                <br><br>
+                &emsp;&emsp;各大收容所在處理民眾有意願領養的相關事宜上，耗費了相當多時間，雖然偶爾會有志工來給予幫助，但時間大多也都是在假日，而且收容所通常都是透過人工方式的方式像是電話或是來信去接洽志工來幫忙，基本上無法即時處理志工的活動，可能因此降低了志工的餐與意願，且收容所除了餵食以外，基本上也無其他閒暇時間去顧及所內的狗狗們的情緒及陪牠們玩樂，這也是牠們看起來十分憂鬱的原因之一。
+                <br><br>
+                &emsp;&emsp;因此，本組想藉由這次專題的機會，建立一個系統能讓相關機構處理流浪狗的流程更有效率，把握住每分每秒讓更多無家可歸的流浪狗擁有一個溫暖的家。
+                
+                </span>
+           </div>
+
+           <div id="alter" class="tabcontent">
+            <table class="table">
+              <tr>
+                <td class="img"><img src="img/camera.png" alt=""></td>
+                <td class="con"><h3 class="p1">拍照通報：</h3>使用者透過照相功能拍攝當下流浪狗的照片，並填寫簡單的基本資料，就會自動傳送所在位置至後台系統分析，若判斷為危急狀況，系統會直接告知動保處去進行救援處理，也為了避免有人為故意之行為，我們設有動物辨識的技術去防止這項問題的發生。</td>
+                <td class="img"><img src="img/dog.png" alt=""></td>
+                <td class="con"><h3>領養配對：</h3>指使用者填寫想要尋找的犬隻特徵標籤，傳送填寫資料後，系統比對後並推薦適合的流浪狗給使用者挑選。</td>
+              </tr>
+
+              <tr>
+                <td class="img"><img src="img/calendar.png" alt=""></td>
+                <td class="con"><h3>預約志工：</h3>在系統內選擇想要服務的日期、時間與單位，系統會自動審核是否預約成功，並且可以在個人檔案查看預約紀錄。</td>
+                <td class="img"><img src="img/responsive.png" alt=""></td>
+                <td class="con"><h3>後台管理系統：</h3>方便機構進行新增、修改、刪除和查詢等功能，以及推播最新消息、重要訊息給使用者。以及進行資料精確度判斷，推算出哪個區域所出沒的流浪狗的機率大小，避免動保處人員在進行抓捕作業時白跑一趟。</td>
+              </tr>
+            </table>
+           </div>
+
+           <div id="delete" class="tabcontent">
+           <table class="table2">
+            <tr>
+              <td class="img2"><img src="img/partnership.png" alt=""></td>
+              <td>使我們的系統更加完善，拓展更多合作的機構。</td>
+            </tr>
+            <tr>
+              <td class="img2"><img src="img/process.png" alt=""></td>
+              <td>做出一個符合使用者與收容所等機構期望的系統，整合流浪狗相關的援助功能，減輕人力成本，讓流程更有效率。</td>
+            </tr>
+            <tr>
+              <td class="img2"><img src="img/kitten.png" alt=""></td>
+              <td>讓更多民眾重視流浪動物，並為收容所等機構進行援助、領養。</td>
+            </tr>
+           </table>
+           </div>
+
+           
+           
+        </div>
+        
+
+        </div>
+
+        </div>
+    </div>
+
+    
+    <script>
+      function openPage(pageName, elmnt, color) {
+          // Hide all elements with class="tabcontent" by default */
+          var i, tabcontent, tablinks;
+          tabcontent = document.getElementsByClassName("tabcontent");
+          for (i = 0; i < tabcontent.length; i++) {
+          tabcontent[i].style.display = "none";
+          }
+      
+          // Remove the background color of all tablinks/buttons
+          tablinks = document.getElementsByClassName("tablink");
+          for (i = 0; i < tablinks.length; i++) {
+          tablinks[i].style.backgroundColor = "";
+          }
+      
+          // Show the specific tab content
+          document.getElementById(pageName).style.display = "block";
+      
+          // Add the specific color to the button used to open the tab content
+          elmnt.style.backgroundColor = color;
+      }
+      
+      // Get the element with id="defaultOpen" and click on it
+      document.getElementById("defaultOpen").click();
+      </script>
+
+
+</body>
+</html>

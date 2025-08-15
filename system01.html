@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/first.css">
+    <title>一汪無際：No Way Home</title>
+</head>
+<body>
+    <div class="top">
+      <h1 class="logo">
+        <a href="index.html">
+            <span>一汪無際:No Way Home</span> 
+        </a>
+      </h1>
+      <ul class="page">  
+        <a href="index.html" style="text-decoration:none">
+        <li class="brand" >
+           <span>專題簡介</span> 
+        </li></a>
+        <a href="system01.html" style="text-decoration:none">
+        <li class="brand ">
+           <span>系統展示</span> 
+        </li></a>
+        <a href="team.html" style="text-decoration:none">
+        <li class="brand ">
+          <span>組員介紹</span> 
+        </li></a>
+        
+       
+      </ul>
+
+    </div>
+    <div class="wrap">
+      <div class="left">
+          <ul class="page1">  
+            <center>
+              <li class="brand1 " onclick="openPage('add', this, '')" id="defaultOpen">
+                <p class="a2">基本操作</p> 
+              </li>
+              
+              <li class="brand1 " onclick="openPage('alter', this, '')">
+                 <p class="a2">通報上傳</p> 
+              </li>
+              
+              <li class="brand1 " onclick="openPage('delete', this, '')">
+                <p class="a2">領養配對</p> 
+              </li>
+              <li class="brand1 " onclick="openPage('delete1', this, '')">
+                <p class="a2">志工預約</p> 
+              </li>
+            </center>
+            </ul>
+
+      </div>
+      <div class="add">
+        <div class="add">
+          <div id="add" class="tabcontent">
+            <table>
+            <tr><td>
+            <iframe width="220" height="450" class="video" src="https://www.youtube.com/embed/gMHaQutbEXQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" style="margin-left:18px;" allowfullscreen></iframe></td>
+            <td><img src="img/basic.jpg" class="proc1" alt=""></td></tr></table></div>
+
+         <div id="alter" class="tabcontent">
+          <table>
+            <tr><td>
+          <iframe width="220" height="450" class="video" src="https://www.youtube.com/embed/ayqcxLZHGMQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" style="margin-left:18px;" allowfullscreen></iframe></td>
+          <td><img src="img/upload.jpg" class="proc2" alt=""></td></tr></table></div>
+
+         <div id="delete" class="tabcontent">
+          <table>
+            <tr><td>
+          <iframe width="220" height="450" class="video" src="https://www.youtube.com/embed/EiqMg9kBvpA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" style="margin-left:18px;" allowfullscreen></iframe></td>
+        <td><img src="img/pair.jpg" class="proc3" alt=""></td></tr></table></div>
+
+         <div id="delete1" class="tabcontent">
+          <table>
+            <tr><td>
+          <iframe width="220" height="450" class="video" src="https://www.youtube.com/embed/yWXIDTPy1Mo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" style="margin-left:18px;"allowfullscreen></iframe></td>
+        <td><img src="img/reservation.jpg" class="proc4" alt=""></td></tr></table></div>
+
+         
+         
+      </div>
+      
+
+      </div>
+
+      </div>
+  </div>
+  <script>
+    function openPage(pageName, elmnt, color) {
+        // Hide all elements with class="tabcontent" by default */
+        var i, tabcontent, tablinks;
+        tabcontent = document.getElementsByClassName("tabcontent");
+        for (i = 0; i < tabcontent.length; i++) {
+        tabcontent[i].style.display = "none";
+        }
+    
+        // Remove the background color of all tablinks/buttons
+        tablinks = document.getElementsByClassName("tablink");
+        for (i = 0; i < tablinks.length; i++) {
+        tablinks[i].style.backgroundColor = "";
+        }
+    
+        // Show the specific tab content
+        document.getElementById(pageName).style.display = "block";
+    
+        // Add the specific color to the button used to open the tab content
+        elmnt.style.backgroundColor = color;
+    }
+    
+    // Get the element with id="defaultOpen" and click on it
+    document.getElementById("defaultOpen").click();
+    </script>
+    
+</body>
+</html>
